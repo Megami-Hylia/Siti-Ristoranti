@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le recensioni dei clienti dell'Osteria da Nino, Verona. Cosa dicono di noi.">
+  <title>Dicono di Noi · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍴</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .head{background:var(--soft);text-align:center;padding:52px 0}
+    .score{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+    .score .big{font-family:'Baloo 2',cursive;font-size:2.6rem;color:var(--red);line-height:1}
+    .score .st{color:var(--amber);font-size:1.2rem}
+    .score small{display:block;color:var(--muted)}
+    .reviews{columns:2;column-gap:20px}
+    .rev{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:20px}
+    .rev .st{color:var(--amber);font-size:.95rem;margin-bottom:8px}
+    .rev p{color:var(--ink)}
+    .rev .who{display:flex;align-items:center;gap:10px;margin-top:14px}
+    .rev .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-family:'Baloo 2',cursive}
+    .rev .who b{display:block;font-size:.95rem}
+    .rev .who small{color:var(--muted);font-size:.8rem}
+    .cta{text-align:center;background:var(--soft);border-radius:22px;padding:40px 22px;margin-top:10px}
+    @media(max-width:680px){.reviews{columns:1}}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="galleria.html">Galleria</a></li>
+      <li><a href="recensioni.html" class="active">Dicono di Noi</a></li>
+      <li><a href="tel:+390451234567" class="call">📞 Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="head"><div class="wrap">
+    <span class="tag">Dicono di noi</span><h2>Le recensioni dei clienti</h2>
+    <div class="score"><span class="big">4,8</span><span><span class="st">★★★★★</span><small>su 320 recensioni</small></span></div>
+  </div></header>
+
+  <section><div class="wrap">
+    <div class="reviews">
+      <div class="rev"><div class="st">★★★★★</div><p>"I bigoli al ragù d'anatra sono i migliori che abbia mai mangiato. Sembra di tornare a casa della nonna. Tornerò sicuramente!"</p><div class="who"><span class="av" style="background:#c8443a">G</span><span><b>Giulia M.</b><small>2 settimane fa</small></span></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"Atmosfera autentica e personale gentilissimo. Il risotto all'Amarone vale il viaggio fino a Verona. Prezzi giusti per la qualità."</p><div class="who"><span class="av" style="background:#e0962e">M</span><span><b>Marco T.</b><small>1 mese fa</small></span></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"Siamo venuti per il nostro anniversario e ci hanno coccolati. Il brasato all'Amarone è da applausi e il tiramisù... che dire!"</p><div class="who"><span class="av" style="background:#4f7a3f">A</span><span><b>Anna e Luca</b><small>1 mese fa</small></span></div></div>
+      <div class="rev"><div class="st">★★★★☆</div><p>"Cucina veronese fatta col cuore. Locale piccolo e accogliente, meglio prenotare. Ottima carta dei vini del territorio."</p><div class="who"><span class="av" style="background:#8a4b2f">P</span><span><b>Paolo R.</b><small>2 mesi fa</small></span></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"Tre generazioni di tradizione si sentono in ogni piatto. La tagliata era cotta alla perfezione. Servizio veloce e cordiale."</p><div class="who"><span class="av" style="background:#3a6ea5">S</span><span><b>Sofia B.</b><small>3 mesi fa</small></span></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"Un'osteria come quelle di una volta. Porzioni generose, ingredienti freschi e una bottiglia di Ripasso eccezionale. Consigliatissimo."</p><div class="who"><span class="av" style="background:#9b59b6">D</span><span><b>Davide F.</b><small>3 mesi fa</small></span></div></div>
+    </div>
+    <div class="cta">
+      <h2>Sei stato da noi?</h2>
+      <p style="color:var(--muted);margin:8px 0 18px">Raccontaci la tua esperienza o prenota il prossimo tavolo.</p>
+      <a href="tel:+390451234567" class="btn btn-p">📞 Prenota un tavolo</a>
+    </div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>📍 Via Roma 42, Verona</li><li>📞 <a href="tel:+390451234567">045 123 4567</a></li><li>✉️ info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

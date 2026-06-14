@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galleria fotografica dell'Osteria da Nino, Verona: i piatti, le sale e l'atmosfera.">
+  <title>Galleria · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍴</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .head{background:var(--soft);text-align:center;padding:52px 0}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:1/1;cursor:pointer;position:relative;background:var(--soft)}
+    .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+    .gallery figure:hover img{transform:scale(1.07)}
+    .gallery figure::after{content:"🔍";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);color:#fff;font-size:1.5rem;opacity:0;transition:.3s}
+    .gallery figure:hover::after{opacity:1}
+    #lightbox{position:fixed;inset:0;background:rgba(15,12,8,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+    #lightbox.open{display:flex}
+    #lightbox img{max-width:90vw;max-height:80vh;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+    #lightbox .cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#fff;font-weight:700}
+    #lightbox button{position:absolute;background:rgba(255,255,255,.14);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer;transition:.2s}
+    #lightbox button:hover{background:rgba(255,255,255,.28)}
+    #lightbox .close{top:20px;right:20px}
+    #lightbox .prev{left:16px;top:50%;transform:translateY(-50%)}
+    #lightbox .next{right:16px;top:50%;transform:translateY(-50%)}
+    @media(max-width:680px){.gallery{grid-template-columns:1fr 1fr;gap:10px}}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="galleria.html" class="active">Galleria</a></li>
+      <li><a href="recensioni.html">Dicono di Noi</a></li>
+      <li><a href="tel:+390451234567" class="call">📞 Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="head"><div class="wrap"><span class="tag">Immagini</span><h2>La nostra galleria</h2><p style="color:var(--muted)">Tocca una foto per ingrandirla</p></div></header>
+
+  <section><div class="wrap">
+    <div class="gallery">
+      <figure><img src="../assets/pasta.jpg" alt="Pasta fresca fatta a mano" loading="lazy"></figure>
+      <figure><img src="../assets/interior.jpg" alt="La sala principale" loading="lazy"></figure>
+      <figure><img src="../assets/tagliata.jpg" alt="Tagliata di manzo con rucola" loading="lazy"></figure>
+      <figure><img src="../assets/wine.jpg" alt="I rossi della Valpolicella" loading="lazy"></figure>
+      <figure><img src="../assets/risotto.jpg" alt="Risotto all'Amarone" loading="lazy"></figure>
+      <figure><img src="../assets/tiramisu.jpg" alt="Tiramisù della casa" loading="lazy"></figure>
+      <figure><img src="../assets/table.jpg" alt="Tavoli pronti per la cena" loading="lazy"></figure>
+      <figure><img src="../assets/ingredients.jpg" alt="Ingredienti del territorio" loading="lazy"></figure>
+      <figure><img src="../assets/winecorner.jpg" alt="L'angolo dei vini" loading="lazy"></figure>
+    </div>
+  </div></section>
+
+  <div id="lightbox">
+    <button class="close" aria-label="Chiudi">✕</button>
+    <button class="prev" aria-label="Precedente">‹</button>
+    <img src="" alt="">
+    <button class="next" aria-label="Successiva">›</button>
+    <div class="cap"></div>
+  </div>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>📍 Via Roma 42, Verona</li><li>📞 <a href="tel:+390451234567">045 123 4567</a></li><li>✉️ info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

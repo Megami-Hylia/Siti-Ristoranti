@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La storia dell'Osteria da Nino: dal 1962 tre generazioni di cucina veronese in Via Roma 42, Verona.">
+  <title>La Nostra Storia · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍷</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .intro-txt{max-width:720px;margin:0 auto;text-align:center}
+    .intro-txt p{color:var(--ink-soft);font-weight:300;font-size:1.08rem;margin-top:16px}
+    .timeline{max-width:760px;margin:60px auto 0;position:relative;padding-left:34px;border-left:2px solid var(--line)}
+    .tl{position:relative;margin-bottom:46px}
+    .tl::before{content:"";position:absolute;left:-43px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--bg)}
+    .tl .yr{font-family:'Playfair Display',serif;color:var(--wine);font-size:1.4rem;font-weight:600}
+    .tl h3{font-size:1.2rem;margin:4px 0 6px}
+    .tl p{color:var(--ink-soft);font-weight:300}
+    .quote{background:var(--bg-2);text-align:center}
+    .quote blockquote{max-width:680px;margin:0 auto;font-family:'Playfair Display',serif;font-size:clamp(1.4rem,3vw,2rem);font-style:italic;line-height:1.4}
+    .quote cite{display:block;margin-top:20px;font-style:normal;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>📍 Via Roma 42, Verona · Mar–Dom 12–14:30 / 19–22:30</span><span>📞 <a href="tel:+390451234567">045 123 4567</a></span></div></div>
+  <nav class="nav"><div class="wrap">
+    <a href="index.html" class="brand">Osteria da Nino<small>Verona · dal 1962</small></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="storia.html" class="active">La Nostra Storia</a></li>
+      <li><a href="galleria.html">Galleria</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="contatti.html#prenota" class="btn-book">Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="phero" style="background-image:url('../assets/ingredients.jpg')">
+    <div class="wrap"><p class="eyebrow">Dal 1962</p><h1>La nostra storia</h1><p>Tre generazioni, una sola passione</p></div>
+  </header>
+
+  <section><div class="wrap">
+    <div class="intro-txt">
+      <p class="eyebrow">L'inizio di tutto</p>
+      <p>L'Osteria da Nino nasce da un sogno semplice: offrire ai veronesi la cucina di casa, fatta con ingredienti veri e tanto tempo. Più di sessant'anni dopo, quel sogno è ancora servito ogni giorno ai nostri tavoli.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl"><div class="yr">1962</div><h3>Nasce l'osteria</h3><p>Nino apre una piccola trattoria in Via Roma con sei tavoli e un menu scritto a mano ogni mattina.</p></div>
+      <div class="tl"><div class="yr">1985</div><h3>La seconda generazione</h3><p>I figli affiancano Nino in cucina e introducono i grandi vini della Valpolicella in carta.</p></div>
+      <div class="tl"><div class="yr">2004</div><h3>Il rinnovo della sala</h3><p>Le sale vengono restaurate mantenendo le travi originali e i pavimenti in cotto.</p></div>
+      <div class="tl"><div class="yr">Oggi</div><h3>La terza generazione</h3><p>I nipoti portano avanti le ricette del nonno con la stessa cura, scegliendo ogni giorno i prodotti del territorio.</p></div>
+    </div>
+  </div></section>
+
+  <section class="quote"><div class="wrap">
+    <blockquote>"In cucina non abbiamo segreti, solo ingredienti buoni e il tempo per cucinarli bene."</blockquote>
+    <cite>— Nino, il fondatore</cite>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="foot-grid">
+      <div><h4>Osteria da Nino</h4><p>La cucina della tradizione veronese dal 1962. Vi aspettiamo nel cuore di Verona.</p></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 42, Verona</li><li><a href="tel:+390451234567">045 123 4567</a></li><li>info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 Osteria da Nino · Via Roma 42, Verona · P.IVA 01234567890</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

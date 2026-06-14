@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Osteria da Nino, Via Roma 42 Verona. Tel. 045 123 4567. Mar–Dom 12–14:30 / 19–22:30.">
+  <title>Osteria da Nino · Verona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍷</text></svg>">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--ink:#f4ece0;--dim:#bcab95;--gold:#d6b072;--card:rgba(255,255,255,.04)}
+    html,body{height:100%}
+    body{
+      font-family:'Inter',system-ui,sans-serif;color:var(--ink);
+      display:flex;align-items:center;justify-content:center;padding:24px;min-height:100svh;
+      background:linear-gradient(rgba(18,13,9,.78),rgba(18,13,9,.86)),
+        url('../assets/interior.jpg'),
+        radial-gradient(circle at 50% 30%,#3a2a1c,#140d09);
+      background-size:cover;background-position:center;-webkit-font-smoothing:antialiased
+    }
+    .card{
+      width:min(440px,100%);text-align:center;
+      background:var(--card);border:1px solid rgba(255,255,255,.12);
+      border-radius:22px;padding:44px 34px;backdrop-filter:blur(8px);
+      box-shadow:0 30px 70px -30px rgba(0,0,0,.7)
+    }
+    .eyebrow{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+    h1{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(2.1rem,8vw,2.9rem);line-height:1.1}
+    .rule{width:46px;height:1px;background:var(--gold);margin:18px auto}
+    .tagline{color:var(--dim);font-weight:300;font-size:.98rem;margin-bottom:24px}
+    .lines{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+    .lines li{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.96rem;color:var(--ink)}
+    .lines .ic{color:var(--gold)}
+    .lines small{color:var(--dim);font-weight:300}
+    .call{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;
+      background:var(--gold);color:#231708;font-weight:600;font-size:1.05rem;
+      padding:16px;border-radius:14px;transition:transform .2s,filter .2s}
+    .call:hover{filter:brightness(1.06);transform:translateY(-2px)}
+    .closed{margin-top:14px;font-size:.8rem;color:var(--dim);font-weight:300}
+    .map-link{display:inline-block;margin-top:6px;color:var(--gold);text-decoration:none;font-size:.84rem}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Verona · dal 1962</p>
+    <h1>Osteria da Nino</h1>
+    <div class="rule"></div>
+    <p class="tagline">Cucina tradizionale veronese</p>
+
+    <ul class="lines">
+      <li><span class="ic">📍</span> Via Roma 42, Verona</li>
+      <li><span class="ic">🕑</span> <span>Mar–Dom 12:00–14:30 / 19:00–22:30</span></li>
+      <li><span class="ic">📞</span> 045 123 4567</li>
+    </ul>
+
+    <a href="tel:+390451234567" class="call">📞 Chiama ora</a>
+    <p class="closed">Lunedì chiuso</p>
+    <a class="map-link" href="https://maps.google.com/?q=Via+Roma+42+Verona" target="_blank" rel="noopener">Apri in mappe →</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Osteria da Nino — 10 versioni dello stesso sito vetrina: dallo stile elegante al minimale, dal single-page al multi-pagina, con prenotazione, galleria e recensioni.">
+  <title>Osteria da Nino · 10 versioni del sito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍷</text></svg>">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#100c0a;--bg-soft:#1a1310;--ink:#f6efe6;--ink-dim:#b9a99a;--line:rgba(255,255,255,.10);--gold:#d6b072}
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',system-ui,sans-serif;background:
+      radial-gradient(1200px 600px at 50% -10%,#3a2418 0%,transparent 60%),
+      radial-gradient(900px 500px at 90% 110%,#2a160f 0%,transparent 55%),var(--bg);
+      color:var(--ink);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+    header{text-align:center;padding:88px 24px 10px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin-bottom:26px;background:rgba(255,255,255,.03)}
+    .eyebrow::before{content:"🍷"}
+    header h1{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(2.3rem,6vw,4rem);line-height:1.05}
+    header h1 em{color:var(--gold);font-style:italic}
+    header p.lead{max-width:600px;margin:20px auto 0;color:var(--ink-dim);font-size:1.05rem;font-weight:300}
+    .facts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+    .fact{font-size:.8rem;color:var(--ink-dim);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+    .fact b{color:var(--ink);font-weight:600}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;padding:50px 0 40px}
+    .card{position:relative;display:flex;flex-direction:column;background:var(--bg-soft);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+    .card:hover{transform:translateY(-7px);border-color:color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 24px 50px -24px rgba(0,0,0,.8)}
+    .banner{height:96px;background:radial-gradient(120px 80px at 80% 120%,color-mix(in srgb,var(--accent-2) 50%,transparent),transparent 70%),linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;padding:0 24px;position:relative}
+    .num{position:absolute;top:14px;right:16px;font-family:'Playfair Display',serif;font-size:1.5rem;color:rgba(255,255,255,.9)}
+    .mark{width:54px;height:54px;display:grid;place-items:center;font-size:1.7rem;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.3);border-radius:14px}
+    .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+    .level{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);font-weight:600;margin-bottom:8px}
+    .body h2{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;line-height:1.2}
+    .desc{margin-top:10px;color:var(--ink-dim);font-size:.92rem;font-weight:300;flex:1}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+    .tag{font-size:.7rem;color:var(--ink-dim);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+    .go{margin-top:18px;display:inline-flex;align-items:center;gap:8px;color:var(--accent-2);font-weight:600;font-size:.9rem}
+    .card:hover .go .arr{transform:translateX(4px)}
+    .arr{transition:transform .2s}
+
+    footer{text-align:center;padding:30px 24px 60px;color:var(--ink-dim);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+    footer strong{color:var(--ink)}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="eyebrow">Un ristorante, dieci siti</span>
+    <h1>Osteria da Nino<br><em>10 modi di raccontarla.</em></h1>
+    <p class="lead">Stesso ristorante, stessi piatti, stessi contatti. Cambiano struttura, eleganza, layout, navigazione e funzionalità. Scegli una versione e visitala.</p>
+    <div class="facts">
+      <span class="fact">📍 <b>Via Roma 42, Verona</b></span>
+      <span class="fact">📞 <b>045 123 4567</b></span>
+      <span class="fact">🕑 Mar–Dom 12–14:30 / 19–22:30</span>
+      <span class="fact">💶 30–40 €</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+
+      <a class="card" href="Sito-1/index.html" style="--accent:#6b2f2f;--accent-2:#d6b072">
+        <div class="banner"><div class="mark">🍷</div><span class="num">01</span></div>
+        <div class="body"><div class="level">Elegante · Single page</div><h2>Single page a scorrimento</h2>
+          <p class="desc">Una sola pagina raffinata con navigazione ad ancore, tipografia serif, colori sobri e grandi foto. Effetto premium.</p>
+          <div class="tags"><span class="tag">Serif</span><span class="tag">Anchor nav</span><span class="tag">Premium</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-2/index.html" style="--accent:#7a2e2e;--accent-2:#b08d4f">
+        <div class="banner"><div class="mark">📖</div><span class="num">02</span></div>
+        <div class="body"><div class="level">Elegante · Multi-pagina</div><h2>Multi-pagina completo</h2>
+          <p class="desc">Cinque pagine separate (Home, Menu, Storia, Galleria, Contatti e Prenotazioni) con navbar classica e stile professionale.</p>
+          <div class="tags"><span class="tag">5 pagine</span><span class="tag">Navbar</span><span class="tag">Form</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-3/index.html" style="--accent:#c75c34;--accent-2:#e0a25e">
+        <div class="banner"><div class="mark">🍴</div><span class="num">03</span></div>
+        <div class="body"><div class="level">Medio · Single page</div><h2>Single page compatto</h2>
+          <p class="desc">Una pagina pulita e moderna, senza fronzoli: presentazione, menu, orari e contatti in sezioni chiare.</p>
+          <div class="tags"><span class="tag">Pulito</span><span class="tag">Moderno</span><span class="tag">Compatto</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-4/index.html" style="--accent:#5c6b3c;--accent-2:#c08a3e">
+        <div class="banner"><div class="mark">🫒</div><span class="num">04</span></div>
+        <div class="body"><div class="level">Medio · Due pagine</div><h2>Due pagine</h2>
+          <p class="desc">Solo Home (presentazione, orari, contatti) e Menu (lista completa con prezzi). Ordinato e funzionale.</p>
+          <div class="tags"><span class="tag">2 pagine</span><span class="tag">Olive</span><span class="tag">Funzionale</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-5/index.html" style="--accent:#3a2a1c;--accent-2:#d6b072">
+        <div class="banner"><div class="mark">📇</div><span class="num">05</span></div>
+        <div class="body"><div class="level">Semplice · Landing</div><h2>Landing page minimale</h2>
+          <p class="desc">Una sola schermata senza scroll: nome, indirizzo, orari, telefono e un bottone "Chiama ora". Un biglietto da visita digitale.</p>
+          <div class="tags"><span class="tag">No scroll</span><span class="tag">Essenziale</span><span class="tag">Call</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-6/index.html" style="--accent:#d6452f;--accent-2:#f0a07a">
+        <div class="banner"><div class="mark">📅</div><span class="num">06</span></div>
+        <div class="body"><div class="level">Medio · Prenotazione</div><h2>Con sistema di prenotazione</h2>
+          <p class="desc">Tre pagine (Home, Menu, Prenota) con form a step: data → orario → persone → conferma. Design moderno e chiaro.</p>
+          <div class="tags"><span class="tag">Wizard</span><span class="tag">3 pagine</span><span class="tag">JS</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-7/index.html" style="--accent:#1c1813;--accent-2:#c9a24b">
+        <div class="banner"><div class="mark">🕯️</div><span class="num">07</span></div>
+        <div class="body"><div class="level">Elegante · Editoriale</div><h2>Storytelling editoriale</h2>
+          <p class="desc">Taglio narrativo e fotografico: la home racconta la storia con scroll lungo e foto a tutto schermo. Pagine Menu, Lo Chef, Contatti.</p>
+          <div class="tags"><span class="tag">Magazine</span><span class="tag">Emozionale</span><span class="tag">Foto</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-8/index.html" style="--accent:#8a4b2f;--accent-2:#d99a5e">
+        <div class="banner"><div class="mark">📜</div><span class="num">08</span></div>
+        <div class="body"><div class="level">Semplice · Menu</div><h2>Il menu come protagonista</h2>
+          <p class="desc">Il sito è quasi solo il menu, diviso per categorie navigabili con tab. In fondo indirizzo e telefono. Nient'altro.</p>
+          <div class="tags"><span class="tag">Tab</span><span class="tag">Menu-first</span><span class="tag">Focus</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-9/index.html" style="--accent:#c8443a;--accent-2:#e0962e">
+        <div class="banner"><div class="mark">📸</div><span class="num">09</span></div>
+        <div class="body"><div class="level">Medio · Galleria & recensioni</div><h2>Galleria e recensioni</h2>
+          <p class="desc">Tre pagine: Home (con menu), Galleria foto con lightbox e "Dicono di Noi" con le recensioni dei clienti. Carino e amichevole.</p>
+          <div class="tags"><span class="tag">Lightbox</span><span class="tag">Recensioni</span><span class="tag">3 pagine</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="Sito-10/index.html" style="--accent:#800000;--accent-2:#ffcc00">
+        <div class="banner"><div class="mark">💾</div><span class="num">10</span></div>
+        <div class="body"><div class="level">Semplice · Vecchia scuola</div><h2>Stile anni 2000</h2>
+          <p class="desc">Volutamente basico: sfondo chiaro, testo semplice, tabelle, nessuna animazione. Una pagina con tutte le info, una sotto l'altra.</p>
+          <div class="tags"><span class="tag">Retro</span><span class="tag">Tabelle</span><span class="tag">Diretto</span></div>
+          <span class="go">Visita <span class="arr">→</span></span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Osteria da Nino</strong> · 10 versioni dello stesso sito vetrina · Via Roma 42, Verona · &copy; 2026</p>
+  </footer>
+</body>
+</html>

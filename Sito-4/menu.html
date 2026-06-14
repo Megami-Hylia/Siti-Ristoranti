@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Menu completo dell'Osteria da Nino, Verona: antipasti, primi, secondi, dolci e vini con prezzi.">
+  <title>Menu · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫒</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .head{background:var(--soft);text-align:center;padding:56px 0}
+    .head h1{font-size:clamp(2rem,5vw,2.8rem)}
+    .head p{color:var(--muted);margin-top:8px}
+    .menu{max-width:780px;margin:0 auto}
+    .cat{margin-bottom:42px}
+    .cat h2{color:var(--olive);font-size:1.5rem;display:flex;align-items:center;gap:12px;margin-bottom:18px}
+    .cat h2::after{content:"";flex:1;height:2px;background:var(--line)}
+    .row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+    .row .nm{font-weight:500}
+    .row small{display:block;color:var(--muted);font-weight:400;font-size:.85rem}
+    .row b{color:var(--warm);white-space:nowrap}
+    .note{background:var(--soft);border-radius:14px;padding:24px;text-align:center;color:var(--muted);margin-top:10px}
+    .note b{color:var(--ink)}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="tel:+390451234567" class="call">📞 Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="head"><div class="wrap"><span class="tag">Alla carta</span><h1>Il nostro menu</h1><p>I sapori della tradizione veneta, ogni giorno freschi</p></div></header>
+
+  <section><div class="wrap menu">
+    <div class="cat"><h2>Antipasti</h2>
+      <div class="row"><span class="nm">Antipasto di salumi e formaggi<small>Salumi veneti e formaggi di malga con mostarda</small></span><b>14 €</b></div>
+      <div class="row"><span class="nm">Carpaccio di manzo<small>Rucola, scaglie di Grana e olio EVO</small></span><b>12 €</b></div>
+      <div class="row"><span class="nm">Bruschette miste della casa<small>Pomodoro, lardo e funghi</small></span><b>8 €</b></div>
+    </div>
+    <div class="cat"><h2>Primi</h2>
+      <div class="row"><span class="nm">Bigoli al ragù d'anatra<small>Pasta fresca trafilata al bronzo</small></span><b>13 €</b></div>
+      <div class="row"><span class="nm">Risotto all'Amarone<small>Mantecato al Grana Padano</small></span><b>15 €</b></div>
+      <div class="row"><span class="nm">Tortellini in brodo<small>Brodo di cappone</small></span><b>11 €</b></div>
+      <div class="row"><span class="nm">Gnocchi al pomodoro e basilico</span><b>10 €</b></div>
+    </div>
+    <div class="cat"><h2>Secondi</h2>
+      <div class="row"><span class="nm">Tagliata di manzo con rucola<small>Controfiletto alla griglia, scaglie di Grana</small></span><b>18 €</b></div>
+      <div class="row"><span class="nm">Brasato all'Amarone<small>Con polenta gialla di Storo</small></span><b>17 €</b></div>
+      <div class="row"><span class="nm">Baccalà alla vicentina<small>Con polenta morbida</small></span><b>16 €</b></div>
+    </div>
+    <div class="cat"><h2>Dolci</h2>
+      <div class="row"><span class="nm">Tiramisù della casa<small>Ricetta di famiglia</small></span><b>6 €</b></div>
+      <div class="row"><span class="nm">Sbrisolona con zabaione</span><b>6 €</b></div>
+      <div class="row"><span class="nm">Panna cotta ai frutti di bosco</span><b>5 €</b></div>
+    </div>
+    <div class="cat"><h2>Vini al calice</h2>
+      <div class="row"><span class="nm">Amarone della Valpolicella DOCG</span><b>8 €</b></div>
+      <div class="row"><span class="nm">Valpolicella Ripasso</span><b>6 €</b></div>
+      <div class="row"><span class="nm">Soave Classico DOC</span><b>5 €</b></div>
+      <div class="row"><span class="nm">Prosecco di Valdobbiadene DOCG</span><b>5 €</b></div>
+    </div>
+    <div class="note">Prezzo medio a persona, bevande escluse: <b>30–40 €</b><br>Per intolleranze e allergie chiedi al personale di sala.</div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 42, Verona</li><li><a href="tel:+390451234567">045 123 4567</a></li><li>info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+</body>
+</html>

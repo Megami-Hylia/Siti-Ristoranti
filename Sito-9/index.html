@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Osteria da Nino, Verona — cucina tradizionale veronese. Menu, galleria fotografica e recensioni dei clienti.">
+  <title>Osteria da Nino · Verona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍴</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero{background:var(--soft);padding:60px 0}
+    .hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+    .hero h1{font-size:clamp(2.3rem,6vw,3.4rem)}
+    .hero p{color:var(--muted);margin:12px 0 22px;max-width:440px}
+    .hero .ph{aspect-ratio:1/1;border-radius:24px;background-image:url('../assets/interior.jpg');background-size:cover;background-position:center;box-shadow:0 24px 44px -26px rgba(0,0,0,.4)}
+    .stars{color:var(--amber);font-size:1.1rem;margin-bottom:10px}
+    .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .fc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center}
+    .fc .ic{font-size:1.6rem}.fc h3{font-size:1.05rem;margin:6px 0}.fc p{color:var(--muted);font-size:.88rem}
+    .menu{background:var(--soft)}
+    .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px;margin-top:30px}
+    .mc h3{color:var(--red);font-size:1.2rem;margin-bottom:10px}
+    .mi{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+    .mi b{color:var(--amber)}
+    .mi small{display:block;color:var(--muted);font-weight:400;font-size:.82rem}
+    .avg{text-align:center;margin-top:24px;color:var(--muted)}.avg b{color:var(--ink)}
+    .links-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:10px}
+    .promo{border-radius:22px;overflow:hidden;position:relative;min-height:200px;display:flex;align-items:flex-end;padding:24px;color:#fff;text-decoration:none}
+    .promo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+    .promo span{position:relative;z-index:2;font-family:'Baloo 2',cursive;font-weight:800;font-size:1.4rem}
+    .promo.g{background:url('../assets/winecorner.jpg') center/cover}
+    .promo.r{background:url('../assets/pasta.jpg') center/cover}
+    @media(max-width:680px){.hero .wrap{grid-template-columns:1fr}.feat,.mgrid,.links-row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="galleria.html">Galleria</a></li>
+      <li><a href="recensioni.html">Dicono di Noi</a></li>
+      <li><a href="tel:+390451234567" class="call">📞 Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="hero"><div class="wrap">
+    <div>
+      <div class="stars">★★★★★ <span style="color:var(--muted);font-size:.85rem;font-weight:700">4,8 · 320 recensioni</span></div>
+      <span class="tag">Verona · dal 1962</span>
+      <h1>Benvenuti all'Osteria da Nino</h1>
+      <p>Cucina tradizionale veronese, pasta fatta a mano e i vini della Valpolicella. Un'osteria di famiglia nel cuore della città.</p>
+      <a href="tel:+390451234567" class="btn btn-p">📞 Prenota un tavolo</a>
+      <a href="#menu" class="btn btn-o">Il menu</a>
+    </div>
+    <div class="ph" role="img" aria-label="Un piatto della casa"></div>
+  </div></header>
+
+  <section><div class="wrap">
+    <div class="feat">
+      <div class="fc"><div class="ic">🍝</div><h3>Pasta fatta in casa</h3><p>Ogni mattina, come una volta</p></div>
+      <div class="fc"><div class="ic">🍷</div><h3>Vini del territorio</h3><p>Amarone, Ripasso, Soave</p></div>
+      <div class="fc"><div class="ic">🏡</div><h3>Ambiente familiare</h3><p>Accoglienza calorosa dal 1962</p></div>
+    </div>
+  </div></section>
+
+  <section class="menu" id="menu"><div class="wrap">
+    <div class="center"><span class="tag">Il menu</span><h2>I nostri piatti</h2></div>
+    <div class="mgrid">
+      <div class="mc"><h3>Antipasti</h3>
+        <div class="mi"><span>Antipasto di salumi e formaggi<small>Salumi veneti e formaggi di malga</small></span><b>14 €</b></div>
+        <div class="mi"><span>Carpaccio di manzo</span><b>12 €</b></div>
+        <div class="mi"><span>Bruschette miste della casa</span><b>8 €</b></div>
+      </div>
+      <div class="mc"><h3>Primi</h3>
+        <div class="mi"><span>Bigoli al ragù d'anatra<small>Pasta fresca al bronzo</small></span><b>13 €</b></div>
+        <div class="mi"><span>Risotto all'Amarone</span><b>15 €</b></div>
+        <div class="mi"><span>Tortellini in brodo</span><b>11 €</b></div>
+      </div>
+      <div class="mc"><h3>Secondi</h3>
+        <div class="mi"><span>Tagliata di manzo con rucola</span><b>18 €</b></div>
+        <div class="mi"><span>Brasato all'Amarone con polenta</span><b>17 €</b></div>
+        <div class="mi"><span>Baccalà alla vicentina</span><b>16 €</b></div>
+      </div>
+      <div class="mc"><h3>Dolci & Vini</h3>
+        <div class="mi"><span>Tiramisù della casa</span><b>6 €</b></div>
+        <div class="mi"><span>Sbrisolona con zabaione</span><b>6 €</b></div>
+        <div class="mi"><span>Amarone della Valpolicella<small>Calice</small></span><b>8 €</b></div>
+      </div>
+    </div>
+    <p class="avg">Prezzo medio a persona, bevande escluse: <b>30–40 €</b></p>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="center"><span class="tag">Scopri di più</span><h2>Dai un'occhiata</h2></div>
+    <div class="links-row">
+      <a class="promo g" href="galleria.html"><span>📸 La galleria</span></a>
+      <a class="promo r" href="recensioni.html"><span>💬 Dicono di noi</span></a>
+    </div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>📍 Via Roma 42, Verona</li><li>📞 <a href="tel:+390451234567">045 123 4567</a></li><li>✉️ info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

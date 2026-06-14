@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Il menu dell'Osteria da Nino, Verona: antipasti, primi, secondi, dolci e vini con prezzi.">
+  <title>Menu · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍝</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .head{background:var(--soft);text-align:center;padding:54px 0}
+    .menu{max-width:780px;margin:0 auto}
+    .cat{margin-bottom:40px}
+    .cat h2{font-size:1.45rem;display:flex;align-items:center;gap:12px;margin-bottom:16px}
+    .cat h2::after{content:"";flex:1;height:2px;background:var(--line)}
+    .row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+    .row small{display:block;color:var(--muted);font-weight:400;font-size:.85rem}
+    .row b{color:var(--brand);white-space:nowrap}
+    .note{background:var(--soft);border-radius:14px;padding:22px;text-align:center;color:var(--muted)}
+    .note b{color:var(--ink)}
+    .center{text-align:center;margin-top:30px}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="prenota.html" class="book">Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="head"><div class="wrap"><span class="tag">Alla carta</span><h2>Il nostro menu</h2></div></header>
+
+  <section><div class="wrap menu">
+    <div class="cat"><h2>Antipasti</h2>
+      <div class="row"><span>Antipasto di salumi e formaggi<small>Salumi veneti e formaggi di malga</small></span><b>14 €</b></div>
+      <div class="row"><span>Carpaccio di manzo<small>Rucola e scaglie di Grana</small></span><b>12 €</b></div>
+      <div class="row"><span>Bruschette miste della casa</span><b>8 €</b></div>
+    </div>
+    <div class="cat"><h2>Primi</h2>
+      <div class="row"><span>Bigoli al ragù d'anatra<small>Pasta fresca al bronzo</small></span><b>13 €</b></div>
+      <div class="row"><span>Risotto all'Amarone</span><b>15 €</b></div>
+      <div class="row"><span>Tortellini in brodo</span><b>11 €</b></div>
+      <div class="row"><span>Gnocchi al pomodoro e basilico</span><b>10 €</b></div>
+    </div>
+    <div class="cat"><h2>Secondi</h2>
+      <div class="row"><span>Tagliata di manzo con rucola</span><b>18 €</b></div>
+      <div class="row"><span>Brasato all'Amarone con polenta</span><b>17 €</b></div>
+      <div class="row"><span>Baccalà alla vicentina</span><b>16 €</b></div>
+    </div>
+    <div class="cat"><h2>Dolci</h2>
+      <div class="row"><span>Tiramisù della casa</span><b>6 €</b></div>
+      <div class="row"><span>Sbrisolona con zabaione</span><b>6 €</b></div>
+      <div class="row"><span>Panna cotta ai frutti di bosco</span><b>5 €</b></div>
+    </div>
+    <div class="cat"><h2>Vini al calice</h2>
+      <div class="row"><span>Amarone della Valpolicella DOCG</span><b>8 €</b></div>
+      <div class="row"><span>Valpolicella Ripasso</span><b>6 €</b></div>
+      <div class="row"><span>Soave Classico DOC</span><b>5 €</b></div>
+      <div class="row"><span>Prosecco di Valdobbiadene DOCG</span><b>5 €</b></div>
+    </div>
+    <div class="note">Prezzo medio a persona, bevande escluse: <b>30–40 €</b></div>
+    <div class="center"><a href="prenota.html" class="btn btn-p">Prenota un tavolo →</a></div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 42, Verona</li><li><a href="tel:+390451234567">045 123 4567</a></li><li>info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Osteria da Nino, Verona — cucina tradizionale veronese dal 1962. Presentazione, orari e contatti.">
+  <title>Osteria da Nino · Verona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫒</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:64px 0}
+    .hero h1{font-size:clamp(2.2rem,5vw,3.3rem)}
+    .hero p{color:var(--muted);margin:14px 0 24px;max-width:460px}
+    .hero .ph{aspect-ratio:4/3;border-radius:16px;background-image:url('../assets/interior.jpg'),linear-gradient(135deg,#5c6b3c,#c08a3e);background-size:cover;background-position:center;box-shadow:0 30px 50px -28px rgba(0,0,0,.35)}
+    .strip{background:var(--soft)}
+    .strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center}
+    .box .ic{font-size:1.6rem;margin-bottom:8px}
+    .box h3{font-size:1.05rem;margin-bottom:6px}
+    .box p{color:var(--muted);font-size:.92rem}
+    .box a{color:var(--olive);font-weight:700;text-decoration:none}
+    .center{text-align:center}
+    .teaser{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;max-width:760px;margin:30px auto 0}
+    .tr{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+    .tr b{color:var(--warm)}
+    @media(max-width:680px){.hero{grid-template-columns:1fr}.strip-grid,.teaser{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <a href="index.html" class="logo">Osteria da <b>Nino</b></a>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="tel:+390451234567" class="call">📞 Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="wrap hero">
+    <div>
+      <span class="tag">Verona · dal 1962</span>
+      <h1>Osteria da Nino</h1>
+      <p>La cucina tradizionale veronese in un ambiente familiare. Pasta fatta a mano, secondi alla brace e i grandi vini della Valpolicella, nel cuore della città.</p>
+      <a href="menu.html" class="btn btn-p">Guarda il menu →</a>
+      <a href="tel:+390451234567" class="btn btn-o">Chiama</a>
+    </div>
+    <div class="ph" role="img" aria-label="Interno dell'osteria"></div>
+  </header>
+
+  <section class="center" style="padding-top:0"><div class="wrap" style="max-width:720px">
+    <span class="tag">Chi siamo</span>
+    <h2>Cucina di casa, dal 1962</h2>
+    <p style="color:var(--muted);margin-top:12px">Da tre generazioni serviamo i piatti della tradizione veneta con ingredienti freschi e di stagione. Un'osteria semplice e accogliente, dove sentirsi a casa e mangiare come una volta.</p>
+  </div></section>
+
+  <section class="strip"><div class="wrap">
+    <div class="strip-grid">
+      <div class="box"><div class="ic">🕑</div><h3>Orari</h3><p>Mar–Dom<br>12:00–14:30 / 19:00–22:30<br>Lunedì chiuso</p></div>
+      <div class="box"><div class="ic">📍</div><h3>Dove siamo</h3><p>Via Roma 42<br>37121 Verona (VR)</p></div>
+      <div class="box"><div class="ic">📞</div><h3>Contatti</h3><p><a href="tel:+390451234567">045 123 4567</a><br><a href="mailto:info@osteriadanino.it">info@osteriadanino.it</a></p></div>
+    </div>
+  </div></section>
+
+  <section class="center"><div class="wrap">
+    <span class="tag">Una selezione</span>
+    <h2>Dal nostro menu</h2>
+    <div class="teaser">
+      <div class="tr"><span>Bigoli al ragù d'anatra</span><b>13 €</b></div>
+      <div class="tr"><span>Risotto all'Amarone</span><b>15 €</b></div>
+      <div class="tr"><span>Tagliata di manzo con rucola</span><b>18 €</b></div>
+      <div class="tr"><span>Brasato all'Amarone</span><b>17 €</b></div>
+      <div class="tr"><span>Antipasto di salumi e formaggi</span><b>14 €</b></div>
+      <div class="tr"><span>Tiramisù della casa</span><b>6 €</b></div>
+    </div>
+    <div style="margin-top:30px"><a href="menu.html" class="btn btn-w">Menu completo →</a></div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="fg">
+      <div><h4>Osteria da Nino</h4><p>Cucina tradizionale veronese dal 1962. Vi aspettiamo in Via Roma 42.</p></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 42, Verona</li><li><a href="tel:+390451234567">045 123 4567</a></li><li>info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="fb">© 2026 Osteria da Nino · Via Roma 42, Verona</div>
+  </div></footer>
+</body>
+</html>

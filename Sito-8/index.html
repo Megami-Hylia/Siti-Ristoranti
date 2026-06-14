@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Il menu dell'Osteria da Nino, Verona. Antipasti, primi, secondi, dolci e vini. Via Roma 42 · 045 123 4567.">
+  <title>Menu · Osteria da Nino · Verona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#faf6ef;--card:#fff;--ink:#2b2620;--muted:#7c7367;--line:#e8ded0;--accent:#8a4b2f;--accent-s:#f0e4d8}
+    body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+    header{text-align:center;padding:54px 0 30px}
+    header .k{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:600}
+    header h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2.2rem,7vw,3rem);margin:10px 0 6px}
+    header p{color:var(--muted);font-size:.96rem}
+
+    .tabs{position:sticky;top:0;z-index:10;background:var(--bg);padding:14px 0;display:flex;gap:8px;overflow-x:auto;justify-content:center;scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
+    .tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);font-family:inherit;font-size:.9rem;font-weight:600;padding:10px 18px;border-radius:30px;cursor:pointer;transition:.2s;white-space:nowrap}
+    .tab:hover{border-color:var(--accent);color:var(--accent)}
+    .tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+
+    main{padding:18px 0 40px}
+    .panel{display:none;animation:fade .3s ease}
+    .panel.show{display:block}
+    @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .panel h2{font-family:'Fraunces',serif;font-weight:600;font-size:1.5rem;color:var(--accent);text-align:center;margin-bottom:6px}
+    .panel .lead{text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:24px}
+    .dish{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+    .dish .n{font-weight:600;font-size:1.05rem}
+    .dish small{display:block;color:var(--muted);font-weight:400;font-size:.86rem;margin-top:2px}
+    .dish .p{font-family:'Fraunces',serif;font-weight:600;color:var(--accent);font-size:1.1rem;white-space:nowrap}
+    .avg{text-align:center;color:var(--muted);font-size:.9rem;margin-top:18px}
+    .avg b{color:var(--ink)}
+
+    footer{background:var(--accent);color:#f6e8dc;text-align:center;padding:34px 22px;margin-top:20px}
+    footer .fh{font-family:'Fraunces',serif;font-size:1.3rem;margin-bottom:10px;color:#fff}
+    footer .frow{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;font-size:.95rem}
+    footer a{color:#fff;text-decoration:none;font-weight:600}
+    footer .hours{margin-top:12px;font-size:.86rem;color:#e9c9b4}
+    .callbtn{display:inline-block;margin-top:18px;background:#fff;color:var(--accent);font-weight:700;text-decoration:none;padding:12px 26px;border-radius:30px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="k">Osteria da Nino · Verona</div>
+    <h1>Il Menu</h1>
+    <p>Cucina tradizionale veronese · dal 1962</p>
+  </header>
+
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-t="antipasti">Antipasti</button>
+    <button class="tab" data-t="primi">Primi</button>
+    <button class="tab" data-t="secondi">Secondi</button>
+    <button class="tab" data-t="dolci">Dolci</button>
+    <button class="tab" data-t="vini">Vini</button>
+  </div>
+
+  <main class="wrap">
+    <section class="panel show" id="antipasti">
+      <h2>Antipasti</h2><p class="lead">Per cominciare</p>
+      <div class="dish"><div class="n">Antipasto di salumi e formaggi<small>Salumi veneti e formaggi di malga con mostarda</small></div><div class="p">14 €</div></div>
+      <div class="dish"><div class="n">Carpaccio di manzo<small>Rucola, scaglie di Grana Padano e olio EVO</small></div><div class="p">12 €</div></div>
+      <div class="dish"><div class="n">Bruschette miste della casa<small>Pane casereccio, pomodoro, lardo e funghi</small></div><div class="p">8 €</div></div>
+    </section>
+
+    <section class="panel" id="primi">
+      <h2>Primi</h2><p class="lead">Pasta e risotti fatti in casa</p>
+      <div class="dish"><div class="n">Bigoli al ragù d'anatra<small>Pasta fresca trafilata al bronzo</small></div><div class="p">13 €</div></div>
+      <div class="dish"><div class="n">Risotto all'Amarone<small>Mantecato al Grana Padano</small></div><div class="p">15 €</div></div>
+      <div class="dish"><div class="n">Tortellini in brodo<small>Brodo di cappone della tradizione</small></div><div class="p">11 €</div></div>
+      <div class="dish"><div class="n">Gnocchi al pomodoro e basilico<small>Patate fresche, San Marzano</small></div><div class="p">10 €</div></div>
+    </section>
+
+    <section class="panel" id="secondi">
+      <h2>Secondi</h2><p class="lead">Carni e piatti del territorio</p>
+      <div class="dish"><div class="n">Tagliata di manzo con rucola<small>Controfiletto alla griglia, scaglie di Grana</small></div><div class="p">18 €</div></div>
+      <div class="dish"><div class="n">Brasato all'Amarone<small>Con polenta gialla di Storo</small></div><div class="p">17 €</div></div>
+      <div class="dish"><div class="n">Baccalà alla vicentina<small>Con polenta morbida</small></div><div class="p">16 €</div></div>
+    </section>
+
+    <section class="panel" id="dolci">
+      <h2>Dolci</h2><p class="lead">Fatti in casa</p>
+      <div class="dish"><div class="n">Tiramisù della casa<small>Ricetta di famiglia, al cucchiaio</small></div><div class="p">6 €</div></div>
+      <div class="dish"><div class="n">Sbrisolona con zabaione<small>Dolce mantovano servito tiepido</small></div><div class="p">6 €</div></div>
+      <div class="dish"><div class="n">Panna cotta ai frutti di bosco<small>Con coulis di stagione</small></div><div class="p">5 €</div></div>
+    </section>
+
+    <section class="panel" id="vini">
+      <h2>Vini al calice</h2><p class="lead">Dalla Valpolicella e dal Veneto</p>
+      <div class="dish"><div class="n">Amarone della Valpolicella DOCG</div><div class="p">8 €</div></div>
+      <div class="dish"><div class="n">Valpolicella Ripasso</div><div class="p">6 €</div></div>
+      <div class="dish"><div class="n">Soave Classico DOC</div><div class="p">5 €</div></div>
+      <div class="dish"><div class="n">Prosecco di Valdobbiadene DOCG</div><div class="p">5 €</div></div>
+    </section>
+
+    <p class="avg">Prezzo medio a persona, bevande escluse: <b>30–40 €</b></p>
+  </main>
+
+  <footer>
+    <div class="fh">Osteria da Nino</div>
+    <div class="frow"><span>📍 Via Roma 42, Verona</span><span>📞 <a href="tel:+390451234567">045 123 4567</a></span></div>
+    <div class="hours">Mar–Dom 12:00–14:30 / 19:00–22:30 · Lunedì chiuso</div>
+    <a href="tel:+390451234567" class="callbtn">📞 Chiama per prenotare</a>
+  </footer>
+
+  <script>
+    const tabs=document.getElementById('tabs');
+    const panels=document.querySelectorAll('.panel');
+    tabs.addEventListener('click',e=>{
+      const b=e.target.closest('.tab'); if(!b)return;
+      tabs.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===b));
+      panels.forEach(p=>p.classList.toggle('show',p.id===b.dataset.t));
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  </script>
+</body>
+</html>

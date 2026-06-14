@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galleria fotografica dell'Osteria da Nino a Verona: i piatti, le sale e l'atmosfera del ristorante.">
+  <title>Galleria · Osteria da Nino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍷</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gallery{columns:3;column-gap:16px}
+    .gallery figure{break-inside:avoid;margin:0 0 16px;border-radius:4px;overflow:hidden;position:relative;cursor:pointer}
+    .gallery img{width:100%;transition:transform .5s;background:var(--bg-2)}
+    .gallery figure:hover img{transform:scale(1.06)}
+    .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px;color:#fff;font-size:.85rem;background:linear-gradient(transparent,rgba(0,0,0,.6));opacity:0;transition:opacity .3s}
+    .gallery figure:hover figcaption{opacity:1}
+    @media(max-width:860px){.gallery{columns:2}}
+    @media(max-width:520px){.gallery{columns:1}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>📍 Via Roma 42, Verona · Mar–Dom 12–14:30 / 19–22:30</span><span>📞 <a href="tel:+390451234567">045 123 4567</a></span></div></div>
+  <nav class="nav"><div class="wrap">
+    <a href="index.html" class="brand">Osteria da Nino<small>Verona · dal 1962</small></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="storia.html">La Nostra Storia</a></li>
+      <li><a href="galleria.html" class="active">Galleria</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="contatti.html#prenota" class="btn-book">Prenota</a></li>
+    </ul>
+  </div></nav>
+
+  <header class="phero" style="background-image:url('../assets/spread.jpg')">
+    <div class="wrap"><p class="eyebrow">Immagini</p><h1>Galleria fotografica</h1><p>Un assaggio della nostra atmosfera</p></div>
+  </header>
+
+  <section><div class="wrap">
+    <div class="gallery">
+      <figure><img src="../assets/pasta.jpg" alt="Pasta fatta in casa" loading="lazy"><figcaption>Pasta fresca fatta a mano</figcaption></figure>
+      <figure><img src="../assets/interior.jpg" alt="La sala del ristorante" loading="lazy"><figcaption>La sala principale</figcaption></figure>
+      <figure><img src="../assets/table.jpg" alt="Tavola apparecchiata" loading="lazy"><figcaption>Tavoli pronti per la cena</figcaption></figure>
+      <figure><img src="../assets/tagliata.jpg" alt="Tagliata di manzo" loading="lazy"><figcaption>Tagliata di manzo con rucola</figcaption></figure>
+      <figure><img src="../assets/wine.jpg" alt="Calici di vino rosso" loading="lazy"><figcaption>I rossi della Valpolicella</figcaption></figure>
+      <figure><img src="../assets/tiramisu.jpg" alt="Tiramisù" loading="lazy"><figcaption>Tiramisù della casa</figcaption></figure>
+      <figure><img src="../assets/ingredients.jpg" alt="Dettaglio cucina" loading="lazy"><figcaption>Ingredienti del territorio</figcaption></figure>
+      <figure><img src="../assets/risotto.jpg" alt="Risotto" loading="lazy"><figcaption>Risotto all'Amarone</figcaption></figure>
+      <figure><img src="../assets/winecorner.jpg" alt="Ambiente accogliente" loading="lazy"><figcaption>L'angolo dei vini</figcaption></figure>
+    </div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="foot-grid">
+      <div><h4>Osteria da Nino</h4><p>La cucina della tradizione veronese dal 1962. Vi aspettiamo nel cuore di Verona.</p></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 42, Verona</li><li><a href="tel:+390451234567">045 123 4567</a></li><li>info@osteriadanino.it</li></ul></div>
+      <div><h4>Orari</h4><ul><li>Mar–Dom 12:00–14:30</li><li>Mar–Dom 19:00–22:30</li><li>Lunedì chiuso</li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 Osteria da Nino · Via Roma 42, Verona · P.IVA 01234567890</div>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
